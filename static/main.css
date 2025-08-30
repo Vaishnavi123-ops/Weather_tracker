@@ -1,0 +1,46 @@
+h1,form,table{
+    margin:100px 0px 0px 0px;
+    text-align:center;
+    
+}
+
+body{
+     background-color:rgb(208, 234, 247);   
+}
+
+ table {
+            
+            margin-left: auto;
+            margin-right: auto;
+            width: 70%;
+            border-collapse: collapse;
+            margin-top: 20px ;
+            background-color: #eaf3f7;
+           
+        }
+
+.container {
+    min-height: 100vh; /* full viewport height */
+    width: 100%;
+    padding: 50px;
+    text-align: center;
+}
+
+
+        /* Search bar */
+input[type="text"] {
+            width: 70%;
+            height: 40px;
+            font-size: 18px;
+            padding: 0 10px;
+}
+
+        /* Button */
+button {
+            height: 44px;
+            font-size: 18px;
+            padding: 0 15px;
+            margin-left: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+}
